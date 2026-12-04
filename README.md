@@ -141,13 +141,13 @@ I'm continuously expanding my knowledge through structured learning and hands-on
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Tasniem-Ahmed&show_icons=true&hide_border=true&bg_color=080D1C&title_color=A78BFA&icon_color=C4B5FD&text_color=EDE9FF&ring_color=6546A5" alt="Tasniem's GitHub Stats" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=Tasniem-Ahmed&show_icons=true&hide_border=true&bg_color=080D1C&title_color=A78BFA&icon_color=C4B5FD&text_color=EDE9FF&ring_color=6546A5" alt="Tasniem's GitHub Stats" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tasniem-Ahmed&layout=compact&hide_border=true&bg_color=080D1C&title_color=A78BFA&text_color=EDE9FF" alt="Most Used Languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Tasniem-Ahmed&layout=compact&hide_border=true&bg_color=080D1C&title_color=A78BFA&text_color=EDE9FF" alt="Most Used Languages" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Tasniem-Ahmed&bg_color=080D1C&color=C4B5FD&line=6546A5&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Graph" />
+<img width="95%" src="https://github-act-graph.rodriaum.com/graph?username=Tasniem-Ahmed&bg_color=080D1C&color=C4B5FD&line=6546A5&point=A78BFA&area=true&hide_border=true" alt="GitHub Contribution Graph" />
 
 </div>
 
